@@ -7,6 +7,10 @@ You can pass either plain string or any React element so that you can style your
 
 both will work.
 
+`subTitleStyle`
+
+If you don't want to use the custom element, then you can use titleStyle to improve the ui for the default Text element.
+
 
 `subtitle`
 
@@ -17,6 +21,9 @@ You can pass either plain string or any React element so that you can style your
 
 both will work.
 
+`titleStyle`
+
+If you don't want to use the custom element, then you can use titleStyle to improve the ui for the default Text element.
 
 `buttons`
 Buttons are an array of object and it can have following attributes. 
